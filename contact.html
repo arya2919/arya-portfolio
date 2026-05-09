@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="theme-color" content="#0d0d0d" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — ARYA</title>
+  <meta name="description" content="Get in touch with Arya Pandey — open for fullstack development roles, internships, and collaborations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav" id="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">ARYA</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link" id="nav-work">Work</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
+        <a href="contact.html" class="nav-link active" id="nav-contact">Contact</a>
+      </div>
+      <button class="nav-menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mobile-link">Work</a>
+      <a href="about.html" class="mobile-link">About</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- CONTACT HERO -->
+  <section class="contact-hero">
+    <span class="label-caps reveal-up" style="display:block;margin-bottom:1.5rem;">GET IN TOUCH</span>
+    <h1 class="contact-big-title reveal-up delay-1">
+      LET'S BUILD<br/>SOMETHING<br/>REMARKABLE.
+    </h1>
+    <p class="body-lg reveal-up delay-2" style="color:var(--on-bg-muted);max-width:520px;">
+      Open to SDE roles, fullstack projects, and internship opportunities. Currently based in Bhubaneswar, India.
+    </p>
+  </section>
+
+  <!-- CONTACT LINKS -->
+  <div class="contact-links-grid">
+    <a href="mailto:aryapandey2919@gmail.com" class="contact-link-card reveal-up">
+      <div>
+        <span class="contact-link-name">Email</span>
+        <span class="contact-link-val">aryapandey2919@gmail.com</span>
+      </div>
+      <span class="contact-arrow">↗</span>
+    </a>
+    <a href="https://linkedin.com/in/aryapandey295" target="_blank" rel="noopener" class="contact-link-card reveal-up delay-1">
+      <div>
+        <span class="contact-link-name">LinkedIn</span>
+        <span class="contact-link-val">linkedin.com/in/aryapandey295</span>
+      </div>
+      <span class="contact-arrow">↗</span>
+    </a>
+    <a href="https://github.com/arya2919" target="_blank" rel="noopener" class="contact-link-card reveal-up delay-2">
+      <div>
+        <span class="contact-link-name">GitHub</span>
+        <span class="contact-link-val">View my repositories</span>
+      </div>
+      <span class="contact-arrow">↗</span>
+    </a>
+    <a href="https://www.instagram.com/leantorch?igsh=aHVoYWtwcmZpd3Zw" target="_blank" rel="noopener" class="contact-link-card reveal-up delay-3">
+      <div>
+        <span class="contact-link-name">Instagram</span>
+        <span class="contact-link-val">@leantorch</span>
+      </div>
+      <span class="contact-arrow">↗</span>
+    </a>
+    <a href="tel:+917424643459" class="contact-link-card reveal-up delay-3">
+      <div>
+        <span class="contact-link-name">Phone</span>
+        <span class="contact-link-val">+91 7424 643 459</span>
+      </div>
+      <span class="contact-arrow">↗</span>
+    </a>
+  </div>
+
+  <!-- CONTACT FORM -->
+  <section class="contact-form-section">
+    <div class="section-header reveal-up">
+      <span class="label-caps">SEND A MESSAGE</span>
+      <h2 class="headline-lg">Have a project in mind?</h2>
+      <p class="body-md" style="margin-top:1rem;">Fill out the form below and I'll get back to you within 24 hours.</p>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <div class="form-field">
+        <label class="form-label" for="name">Name</label>
+        <input class="form-input" id="name" type="text" name="name" placeholder="Your full name" required />
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="email">Email</label>
+        <input class="form-input" id="email" type="email" name="email" placeholder="your@email.com" required />
+      </div>
+      <div class="form-field full">
+        <label class="form-label" for="subject">Subject</label>
+        <input class="form-input" id="subject" type="text" name="subject" placeholder="What's this about?" />
+      </div>
+      <div class="form-field full">
+        <label class="form-label" for="message">Message</label>
+        <textarea class="form-textarea" id="message" name="message" rows="6" placeholder="Tell me about your project, role, or idea..." required></textarea>
+      </div>
+      <div class="form-submit">
+        <button type="submit" class="btn-solid" id="submit-btn">Send Message</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- AVAILABILITY NOTE -->
+  <section class="section" style="padding-top:0;">
+    <div style="border-top:1px solid var(--border);padding-top:3rem;display:flex;align-items:center;gap:1rem;">
+      <div style="width:8px;height:8px;border-radius:50%;background:#4ade80;animation:pulse 2s infinite;"></div>
+      <p class="label-caps" style="color:var(--on-bg-muted);">CURRENTLY OPEN TO OPPORTUNITIES — CS GRAD 26 · INDIA</p>
+    </div>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.5; transform: scale(1.3); }
+      }
+    </style>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">ARYA</span>
+          <p class="body-md footer-tagline">Fullstack Developer · CS Grad 26</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Navigation</span>
+            <a href="index.html" class="footer-link">Work</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Connect</span>
+            <a href="https://linkedin.com/in/aryapandey295" target="_blank" rel="noopener" class="footer-link">↘ LinkedIn</a>
+            <a href="https://github.com/arya2919" target="_blank" rel="noopener" class="footer-link">↘ GitHub</a>
+            <a href="https://www.instagram.com/leantorch?igsh=aHVoYWtwcmZpd3Zw" target="_blank" rel="noopener" class="footer-link">↘ Instagram</a>
+            <a href="mailto:aryapandey2919@gmail.com" class="footer-link">↘ Email</a>
+          </div>
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Contact</span>
+            <a href="mailto:aryapandey2919@gmail.com" class="footer-link">aryapandey2919@gmail.com</a>
+            <a href="tel:+917424643459" class="footer-link">+91 7424 643 459</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="label-caps">© 2024 DESIGNED BY ARYA PANDEY — ALL RIGHTS RESERVED</span>
+        <span class="label-caps footer-location">INDIA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

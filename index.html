@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="theme-color" content="#0d0d0d" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARYA — Portfolio</title>
+  <meta name="description" content="Arya Pandey — Fullstack Developer & SDE | Building high-quality digital experiences with HTML, CSS, JavaScript, ReactJS, Node.js & Java." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav" id="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">ARYA</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active" id="nav-work">Work</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+      </div>
+      <button class="nav-menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mobile-link">Work</a>
+      <a href="about.html" class="mobile-link">About</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-label reveal-up">
+      <span class="label-caps">AVAILABLE FOR WORK</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="hero-line reveal-up delay-1">I'M A</span>
+      <span class="hero-line reveal-up delay-2">FULLSTACK</span>
+      <span class="hero-line hero-line--accent reveal-up delay-3">DEVELOPER</span>
+    </h1>
+    <div class="hero-sub reveal-up delay-4">
+      <p class="body-lg">Building high-quality, impactful digital experiences with precision and purpose.</p>
+      <a href="contact.html" class="btn-ghost">Let's Connect ↘</a>
+    </div>
+    <div class="hero-scroll-hint reveal-up delay-5">
+      <span class="label-caps">SCROLL TO EXPLORE</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span class="label-caps">FULLSTACK DEV</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">REACTJS</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">NODE.JS</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">JAVA / SPRING</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">300+ DSA</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">FULLSTACK DEV</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">REACTJS</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">NODE.JS</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">JAVA / SPRING</span>
+      <span class="marquee-dot">●</span>
+      <span class="label-caps">300+ DSA</span>
+      <span class="marquee-dot">●</span>
+    </div>
+  </div>
+
+  <!-- WHAT I DO -->
+  <section class="section skills-section" id="skills">
+    <div class="section-label reveal-up">
+      <span class="label-caps">WHAT I DO</span>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-item reveal-up delay-1" data-index="01">
+        <div class="skill-header">
+          <span class="skill-number label-caps">01</span>
+          <h2 class="skill-title">FULLSTACK</h2>
+        </div>
+        <p class="skill-desc body-md">End-to-end web development with HTML, CSS, JavaScript, ReactJS, and Node.js — from polished UI to robust backend APIs.</p>
+      </div>
+      <div class="skill-item reveal-up delay-2" data-index="02">
+        <div class="skill-header">
+          <span class="skill-number label-caps">02</span>
+          <h2 class="skill-title">BACKEND</h2>
+        </div>
+        <p class="skill-desc body-md">Building scalable REST APIs and server-side systems with Java, Spring Boot, and Node.js. Optimized for performance and reliability.</p>
+      </div>
+      <div class="skill-item reveal-up delay-3" data-index="03">
+        <div class="skill-header">
+          <span class="skill-number label-caps">03</span>
+          <h2 class="skill-title">ALGORITHMS</h2>
+        </div>
+        <p class="skill-desc body-md">Solved 300+ problems on LeetCode and other competitive platforms. Strong foundations in Data Structures and Algorithms.</p>
+      </div>
+      <div class="skill-item reveal-up delay-4" data-index="04">
+        <div class="skill-header">
+          <span class="skill-number label-caps">04</span>
+          <h2 class="skill-title">RESEARCH</h2>
+        </div>
+        <p class="skill-desc body-md">Quantitative research, data analysis, and problem solving — trained with J.P. Morgan's simulation and other industry programs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section class="section projects-section" id="projects">
+    <div class="section-header reveal-up">
+      <span class="label-caps">SELECTED WORK</span>
+      <h2 class="headline-lg">Featured Projects</h2>
+    </div>
+    <div class="projects-list">
+
+      <!-- Project 1 -->
+      <article class="project-card reveal-up" id="proj-itjobxs">
+        <a href="project.html?id=itjobxs" class="project-card-inner">
+          <div class="project-img-wrap">
+            <div class="project-img project-img--code">
+              <div class="code-preview">
+                <div class="code-line"><span class="code-kw">const</span> <span class="code-var">verifyUser</span> = <span class="code-kw">async</span> (req, res) => {</div>
+                <div class="code-line code-indent"><span class="code-kw">const</span> token = req.headers[<span class="code-str">'authorization'</span>];</div>
+                <div class="code-line code-indent"><span class="code-kw">if</span> (!token) <span class="code-kw">return</span> res.status(<span class="code-num">401</span>).json({</div>
+                <div class="code-line code-indent-2">message: <span class="code-str">'Unauthorized'</span></div>
+                <div class="code-line code-indent">});</div>
+                <div class="code-line code-indent"><span class="code-kw">const</span> decoded = jwt.verify(token, process.env.<span class="code-var">SECRET</span>);</div>
+                <div class="code-line code-indent"><span class="code-cm">// Integrate reCAPTCHA layer</span></div>
+                <div class="code-line code-indent"><span class="code-kw">await</span> <span class="code-fn">validateRecaptcha</span>(req.body.token);</div>
+                <div class="code-line">};</div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <span class="label-caps">VIEW PROJECT ↗</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="label-caps project-category">SDE INTERNSHIP</span>
+            <h3 class="project-title">ITJOBXS Platform</h3>
+            <p class="project-desc body-md">User verification, anti-bot system with Google reCAPTCHA, and fake-user detection for a fully responsive job portal.</p>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">React</span>
+              <span class="tag">reCAPTCHA</span>
+              <span class="tag">JWT</span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal-up delay-1" id="proj-dsa">
+        <a href="project.html?id=dsa" class="project-card-inner">
+          <div class="project-img-wrap">
+            <div class="project-img project-img--algo">
+              <div class="algo-visual">
+                <div class="algo-bars">
+                  <div class="bar" style="--h:40%"></div>
+                  <div class="bar" style="--h:70%"></div>
+                  <div class="bar" style="--h:30%"></div>
+                  <div class="bar" style="--h:90%"></div>
+                  <div class="bar" style="--h:55%"></div>
+                  <div class="bar" style="--h:75%"></div>
+                  <div class="bar" style="--h:45%"></div>
+                  <div class="bar" style="--h:85%"></div>
+                  <div class="bar active-bar" style="--h:60%"></div>
+                  <div class="bar" style="--h:95%"></div>
+                  <div class="bar" style="--h:35%"></div>
+                  <div class="bar" style="--h:65%"></div>
+                </div>
+                <div class="algo-stats">
+                  <div class="stat-item"><span class="label-caps">SOLVED</span><span class="stat-num">300+</span></div>
+                  <div class="stat-item"><span class="label-caps">PLATFORM</span><span class="stat-num">LC + GFG</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <span class="label-caps">VIEW PROJECT ↗</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="label-caps project-category">COMPETITIVE PROGRAMMING</span>
+            <h3 class="project-title">300+ DSA Solutions</h3>
+            <p class="project-desc body-md">Mastered Data Structures and Algorithms across LeetCode and GeeksForGeeks — arrays, trees, graphs, DP, and beyond.</p>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">LeetCode</span>
+              <span class="tag">DSA</span>
+              <span class="tag">Problem Solving</span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card reveal-up delay-2" id="proj-fullstack">
+        <a href="project.html?id=fullstack" class="project-card-inner">
+          <div class="project-img-wrap">
+            <div class="project-img project-img--ui">
+              <div class="ui-mockup">
+                <div class="mockup-nav"><span></span><span></span><span></span></div>
+                <div class="mockup-hero">
+                  <div class="mockup-h1"></div>
+                  <div class="mockup-h2"></div>
+                  <div class="mockup-btn"></div>
+                </div>
+                <div class="mockup-cards">
+                  <div class="mockup-card"></div>
+                  <div class="mockup-card"></div>
+                  <div class="mockup-card"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <span class="label-caps">VIEW PROJECT ↗</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="label-caps project-category">FULLSTACK WEB APP</span>
+            <h3 class="project-title">Responsive Web Platform</h3>
+            <p class="project-desc body-md">A fully responsive web application with authentication, dynamic UI, and a RESTful API backend — built with the MERN stack.</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Express</span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE TIMELINE -->
+  <section class="section experience-section" id="experience">
+    <div class="section-header reveal-up">
+      <span class="label-caps">EXPERIENCE</span>
+      <h2 class="headline-lg">Over a year of experience building scalable software and working across the full stack.</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal-up delay-1">
+        <div class="timeline-year label-caps">2025</div>
+        <div class="timeline-content">
+          <h3 class="timeline-role">SDE Intern</h3>
+          <p class="timeline-company">ITJOBXS</p>
+          <p class="timeline-detail body-md">June 2025 – August 2025 · India</p>
+          <ul class="timeline-bullets body-md">
+            <li>Worked on Design and Development of a fully responsive webpage for ITJOBXS.</li>
+            <li>Implemented User Verification/Authentication and Engineering challenges for detecting and removing fake bots.</li>
+            <li>Integrated Google reCAPTCHA to enhance platform integrity and reduce fraudulent activity.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item reveal-up delay-2">
+        <div class="timeline-year label-caps">2022–</div>
+        <div class="timeline-content">
+          <h3 class="timeline-role">B.Tech Computer Science</h3>
+          <p class="timeline-company">Siksha 'O' Anusandhan University</p>
+          <p class="timeline-detail body-md">Expected Graduation: 2026 · CS Grad 26</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section certs-section" id="certifications">
+    <div class="section-header reveal-up">
+      <span class="label-caps">CERTIFICATIONS</span>
+      <h2 class="headline-lg">Validated by industry leaders.</h2>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal-up delay-1">
+        <div class="cert-logo">🟠</div>
+        <div class="cert-info">
+          <h3 class="cert-name">API Fundamentals Student Expert</h3>
+          <p class="cert-issuer label-caps">POSTMAN</p>
+        </div>
+      </div>
+      <div class="cert-card reveal-up delay-2">
+        <div class="cert-logo">🏦</div>
+        <div class="cert-info">
+          <h3 class="cert-name">Quantitative Research Job Simulation</h3>
+          <p class="cert-issuer label-caps">J.P. MORGAN</p>
+        </div>
+      </div>
+      <div class="cert-card reveal-up delay-3">
+        <div class="cert-logo">⚡</div>
+        <div class="cert-info">
+          <h3 class="cert-name">HackerWars5.0 @SOA — Smart India Hackathon 2024</h3>
+          <p class="cert-issuer label-caps">INTERNAL HACKATHON</p>
+        </div>
+      </div>
+      <div class="cert-card reveal-up delay-4">
+        <div class="cert-logo">✅</div>
+        <div class="cert-info">
+          <h3 class="cert-name">Problem Solving (Basic)</h3>
+          <p class="cert-issuer label-caps">HACKERRANK</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="section-header reveal-up">
+      <span class="label-caps">WHAT THEY SAID</span>
+    </div>
+    <div class="testimonials-list">
+      <blockquote class="testimonial reveal-up delay-1">
+        <p class="testimonial-quote headline-lg">"Arya has a rare combination of strong algorithmic thinking and practical fullstack skills — a developer who ships."</p>
+        <footer class="testimonial-footer">
+          <cite class="testimonial-name">Recruiter Note</cite>
+          <span class="testimonial-role label-caps">ITJOBXS INTERNSHIP FEEDBACK</span>
+        </footer>
+      </blockquote>
+      <blockquote class="testimonial reveal-up delay-2">
+        <p class="testimonial-quote headline-lg">"Passionate about solving real engineering problems with clean, scalable code."</p>
+        <footer class="testimonial-footer">
+          <cite class="testimonial-name">Peer Review</cite>
+          <span class="testimonial-role label-caps">SIKSHA 'O' ANUSANDHAN UNIVERSITY</span>
+        </footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">ARYA</span>
+          <p class="body-md footer-tagline">Fullstack Developer · CS Grad 26</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Navigation</span>
+            <a href="index.html" class="footer-link">Work</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Connect</span>
+            <a href="https://linkedin.com/in/aryapandey295" target="_blank" rel="noopener" class="footer-link">↘ LinkedIn</a>
+            <a href="https://github.com/arya2919" target="_blank" rel="noopener" class="footer-link">↘ GitHub</a>
+            <a href="https://www.instagram.com/leantorch?igsh=aHVoYWtwcmZpd3Zw" target="_blank" rel="noopener" class="footer-link">↘ Instagram</a>
+            <a href="mailto:aryapandey2919@gmail.com" class="footer-link">↘ Email</a>
+          </div>
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Contact</span>
+            <a href="mailto:aryapandey2919@gmail.com" class="footer-link">aryapandey2919@gmail.com</a>
+            <a href="tel:+917424643459" class="footer-link">+91 7424 643 459</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="label-caps">© 2024 DESIGNED BY ARYA PANDEY — ALL RIGHTS RESERVED</span>
+        <span class="label-caps footer-location">INDIA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

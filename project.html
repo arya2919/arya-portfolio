@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="theme-color" content="#0d0d0d" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project — ARYA</title>
+  <meta name="description" content="Project details — Arya Pandey's portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav" id="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">ARYA</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active" id="nav-work">Work</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+      </div>
+      <button class="nav-menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mobile-link">Work</a>
+      <a href="about.html" class="mobile-link">About</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <div id="project-content"></div>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">ARYA</span>
+          <p class="body-md footer-tagline">Fullstack Developer · CS Grad 26</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Navigation</span>
+            <a href="index.html" class="footer-link">Work</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Connect</span>
+            <a href="https://linkedin.com/in/aryapandey295" target="_blank" rel="noopener" class="footer-link">↘ LinkedIn</a>
+            <a href="https://github.com/arya2919" target="_blank" rel="noopener" class="footer-link">↘ GitHub</a>
+            <a href="https://www.instagram.com/leantorch?igsh=aHVoYWtwcmZpd3Zw" target="_blank" rel="noopener" class="footer-link">↘ Instagram</a>
+            <a href="mailto:aryapandey2919@gmail.com" class="footer-link">↘ Email</a>
+          </div>
+          <div class="footer-col">
+            <span class="label-caps footer-col-title">Contact</span>
+            <a href="mailto:aryapandey2919@gmail.com" class="footer-link">aryapandey2919@gmail.com</a>
+            <a href="tel:+917424643459" class="footer-link">+91 7424 643 459</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="label-caps">© 2024 DESIGNED BY ARYA PANDEY — ALL RIGHTS RESERVED</span>
+        <span class="label-caps footer-location">INDIA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    const projects = {
+      itjobxs: {
+        category: 'SDE INTERNSHIP · 2025',
+        title: 'ITJOBXS Platform',
+        role: 'SDE Intern',
+        duration: 'June 2025 – August 2025',
+        tech: 'Node.js · React · JWT · reCAPTCHA · REST API',
+        desc: 'Worked on the design and development of a fully responsive web platform for ITJOBXS, a job portal focused on serving the Indian tech hiring market.',
+        sections: [
+          { h: 'The Challenge', p: 'ITJOBXS needed a robust anti-fraud system to identify and remove fake bot accounts that were degrading platform quality and user trust.' },
+          { h: 'What I Built', p: 'Implemented User Verification and Authentication flows with JWT. Built Engineering Challenges (logic-based CAPTCHA) to filter bots. Integrated Google reCAPTCHA on critical user flows to block automated submissions.' },
+          { h: 'Impact', p: 'Reduced fraudulent activity on the platform, improved authentication security, and delivered a fully responsive frontend for the key sections.' },
+        ],
+        tags: ['Node.js', 'React', 'JWT Auth', 'reCAPTCHA', 'REST API', 'Responsive Design'],
+      },
+      dsa: {
+        category: 'COMPETITIVE PROGRAMMING',
+        title: '300+ DSA Solutions',
+        role: 'Independent Study',
+        duration: '2022 – Present',
+        tech: 'Java · LeetCode · GeeksForGeeks',
+        desc: 'A consistent journey of solving 300+ algorithmic problems across LeetCode and GFG, covering the full spectrum of competitive programming topics.',
+        sections: [
+          { h: 'Topics Covered', p: 'Arrays, Strings, Linked Lists, Stacks, Queues, Trees, Graphs, Heaps, Dynamic Programming, Greedy Algorithms, Bit Manipulation, Searching, and Sorting.' },
+          { h: 'Approach', p: 'Focused on understanding patterns and problem-solving frameworks rather than memorisation. Built intuition for time/space complexity trade-offs.' },
+          { h: 'Results', p: '300+ problems solved with strong focus on medium and hard difficulty. Regular participation in weekly contests on LeetCode.' },
+        ],
+        tags: ['Java', 'LeetCode', 'GFG', 'DSA', 'Competitive Programming', 'Algorithms'],
+      },
+      fullstack: {
+        category: 'FULLSTACK WEB APP',
+        title: 'Responsive Web Platform',
+        role: 'Fullstack Developer',
+        duration: '2024',
+        tech: 'React · Node.js · MongoDB · Express',
+        desc: 'A full-featured MERN stack web application with authentication, dynamic UI, and a complete RESTful API backend.',
+        sections: [
+          { h: 'Architecture', p: 'React frontend with context-based state management. Node.js/Express backend with JWT authentication. MongoDB database with Mongoose ODM.' },
+          { h: 'Key Features', p: 'User registration and login with JWT. Protected routes and role-based access. Responsive UI with smooth transitions. RESTful API with validation and error handling.' },
+          { h: 'Learnings', p: 'Deepened understanding of fullstack architecture, API design, and deployment workflows. Strengthened skills in async JavaScript and React hooks.' },
+        ],
+        tags: ['React', 'Node.js', 'MongoDB', 'Express', 'JWT', 'REST API'],
+      },
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id') || 'itjobxs';
+    const p = projects[id] || projects.itjobxs;
+
+    document.title = p.title + ' — ARYA';
+    document.getElementById('project-content').innerHTML = `
+      <section class="project-hero">
+        <span class="project-hero-label label-caps reveal-up">${p.category}</span>
+        <h1 class="project-hero-title reveal-up delay-1">${p.title}</h1>
+        <div class="project-hero-meta">
+          <div class="project-meta-item">
+            <span class="label-caps">Role</span>
+            <span style="font-size:15px;margin-top:0.4rem;display:block;">${p.role}</span>
+          </div>
+          <div class="project-meta-item">
+            <span class="label-caps">Duration</span>
+            <span style="font-size:15px;margin-top:0.4rem;display:block;">${p.duration}</span>
+          </div>
+          <div class="project-meta-item">
+            <span class="label-caps">Technologies</span>
+            <span style="font-size:15px;margin-top:0.4rem;display:block;">${p.tech}</span>
+          </div>
+        </div>
+      </section>
+      <section class="project-content">
+        <p class="body-lg" style="color:var(--on-bg-muted);margin-bottom:3rem;">${p.desc}</p>
+        ${p.sections.map(s => `<h2>${s.h}</h2><p>${s.p}</p>`).join('')}
+        <div class="project-tags" style="margin-top:3rem;">
+          ${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}
+        </div>
+        <div style="margin-top:4rem;display:flex;gap:1rem;">
+          <a href="index.html" class="btn-ghost">← Back to Work</a>
+          <a href="contact.html" class="btn-solid">Hire Me ↗</a>
+        </div>
+      </section>
+    `;
+
+    // Re-trigger reveal
+    document.querySelectorAll('.reveal-up').forEach(el => {
+      setTimeout(() => el.classList.add('revealed'), 200);
+    });
+  </script>
+</body>
+</html>
