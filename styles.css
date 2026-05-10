@@ -138,6 +138,10 @@ ul { list-style: none; }
   flex-direction: column;
   margin-bottom: 3rem;
   color: rgb(235, 89, 57);
+  /* Prevent single long words from overflowing on mobile */
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
 }
 .hero-line { display: block; overflow: hidden; }
 .hero-line--accent { color: transparent; -webkit-text-stroke: 1px rgb(235, 89, 57); }
@@ -545,6 +549,58 @@ ul { list-style: none; }
 html, body { max-width: 100%; overflow-x: hidden; }
 
 /* ==========================================================================
+   ALL PHONES & SMALL TABLETS (≤ 767px) — Broad mobile baseline
+   This fires first so all phones get safe defaults regardless of exact width.
+   ========================================================================== */
+@media (max-width: 767px) {
+  /* Hero title: pure vw-based, no hard minimum — scales with ANY screen width */
+  .hero-title {
+    font-size: clamp(28px, 9.5vw, 56px);
+    letter-spacing: -0.025em;
+    margin-bottom: 1.8rem;
+  }
+  /* Ensure hero lines never exceed their container */
+  .hero-line {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+    max-width: 100%;
+    display: block;
+  }
+  /* Hero top padding: tighter on phones */
+  .hero {
+    padding-top: calc(var(--nav-h) + 2.5rem);
+    padding-bottom: 3rem;
+    min-height: 100svh;
+  }
+  .hero-scroll-hint { display: none; }
+  .hero-sub { flex-direction: column; gap: 1.2rem; }
+  .hero-sub .body-lg { min-width: unset; width: 100%; font-size: 15px; }
+
+  /* Nav: hamburger on all phones */
+  .nav-links { display: none; }
+  .nav-menu-toggle { display: flex; }
+  .nav-mobile-menu.open { display: flex; }
+
+  /* Projects always stack on phones */
+  .project-card-inner { grid-template-columns: 1fr; }
+  .project-meta { padding: 1.8rem var(--margin); }
+
+  /* Timeline */
+  .timeline-item { grid-template-columns: 80px 1fr; gap: 1rem; padding: 2rem 0; }
+
+  /* Footer */
+  .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+  .footer-links-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+  .footer-location { display: none; }
+
+  /* Contact */
+  .contact-form { grid-template-columns: 1fr; }
+  .form-field.full { grid-column: 1; }
+}
+
+/* ==========================================================================
    XS — Small phones (≤ 479px) — iPhone SE, Galaxy A, small Android
    ========================================================================== */
 @media (max-width: 479px) {
@@ -562,15 +618,13 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .nav-mobile-menu.open { display: flex; }
 
   /* Hero */
-  .hero {
-    padding: calc(var(--nav-h) + 3rem) var(--margin) 3rem;
-    min-height: 100svh;
-  }
+  .hero { padding-top: calc(var(--nav-h) + 2rem); }
   .hero-label { margin-bottom: 1.5rem; }
   .hero-title {
-    font-size: clamp(36px, 12.5vw, 52px);
-    margin-bottom: 2rem;
-    letter-spacing: -0.03em;
+    /* Even smaller on tiny phones — 9.5vw at 375px = 35.6px, at 320px = 30.4px */
+    font-size: clamp(26px, 9.5vw, 44px);
+    margin-bottom: 1.8rem;
+    letter-spacing: -0.025em;
   }
   .hero-sub { flex-direction: column; gap: 1.2rem; }
   .hero-sub .body-lg { font-size: 14px; min-width: unset; width: 100%; }
@@ -678,11 +732,9 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .nav-mobile-menu { padding: 1.5rem var(--margin); }
   .nav-mobile-menu.open { display: flex; }
 
-  .hero {
-    padding: calc(var(--nav-h) + 4rem) var(--margin) 3.5rem;
-    min-height: 100svh;
-  }
-  .hero-title { font-size: clamp(44px, 11vw, 64px); }
+  .hero { padding-top: calc(var(--nav-h) + 2.5rem); }
+  /* 9.5vw at 480px = 45.6px, at 639px = 60.7px — safe for "FULLSTACK" */
+  .hero-title { font-size: clamp(30px, 9.5vw, 52px); }
   .hero-sub { flex-direction: column; gap: 1.5rem; }
   .hero-sub .body-lg { min-width: unset; width: 100%; }
   .hero-scroll-hint { display: none; }
