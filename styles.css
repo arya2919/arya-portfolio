@@ -524,85 +524,130 @@ ul { list-style: none; }
 .cursor.hovering { width: 14px; height: 14px; }
 .cursor-ring.hovering { width: 56px; height: 56px; opacity: 0.6; }
 
-/* ============================
-   RESPONSIVE — ALL BREAKPOINTS
-   320  → phone-sm
-   480  → phone
-   640  → phone-lg
-   768  → tablet (iPad mini/Air portrait)
-   1024 → tablet-lg (iPad Pro / landscape tablet)
-   1280 → laptop
-   1536 → desktop
-   1920 → wide / Mac
-   ============================== */
+/* ==========================================================================
+   RESPONSIVE — COMPLETE SYSTEM
+   320px  → phone-xs (small Android)
+   480px  → phone    (standard phone)
+   640px  → phone-lg (large phone)
+   768px  → tablet   (iPad mini/Air portrait)
+   1024px → tablet-lg (iPad Pro / landscape)
+   1280px → laptop   (MacBook 13/14")
+   1536px → desktop  (MacBook Pro 16" / iMac)
+   1920px → wide     (4K / large Mac)
+   ========================================================================== */
 
-/* Hide cursor on touch devices */
+/* ── Hide cursor on touch/hover:none devices ── */
 @media (hover: none) {
   .cursor, .cursor-ring { display: none; }
 }
 
-/* ---- XS: Small phones (≤ 479px) ---- */
+/* ── Prevent any horizontal overflow globally ── */
+html, body { max-width: 100%; overflow-x: hidden; }
+
+/* ==========================================================================
+   XS — Small phones (≤ 479px) — iPhone SE, Galaxy A, small Android
+   ========================================================================== */
 @media (max-width: 479px) {
   :root {
     --margin: 18px;
-    --section-gap: 5rem;
+    --section-gap: 4.5rem;
     --nav-h: 60px;
   }
 
-  .nav-logo { font-size: 15px; }
+  /* Nav */
+  .nav-logo { font-size: 15px; letter-spacing: 0.12em; }
   .nav-links { display: none; }
   .nav-menu-toggle { display: flex; }
+  .nav-mobile-menu { padding: 1.5rem var(--margin); }
   .nav-mobile-menu.open { display: flex; }
 
+  /* Hero */
   .hero {
-    padding: calc(var(--nav-h) + 3.5rem) var(--margin) 3rem;
+    padding: calc(var(--nav-h) + 3rem) var(--margin) 3rem;
     min-height: 100svh;
   }
-  .hero-title { font-size: clamp(38px, 13vw, 56px); margin-bottom: 2rem; }
   .hero-label { margin-bottom: 1.5rem; }
+  .hero-title {
+    font-size: clamp(36px, 12.5vw, 52px);
+    margin-bottom: 2rem;
+    letter-spacing: -0.03em;
+  }
   .hero-sub { flex-direction: column; gap: 1.2rem; }
-  .hero-sub .body-lg { font-size: 15px; }
+  .hero-sub .body-lg { font-size: 14px; min-width: unset; width: 100%; }
   .hero-scroll-hint { display: none; }
+  .btn-ghost, .btn-solid {
+    font-size: 10px;
+    padding: 0.75rem 1.3rem;
+    width: 100%;
+    justify-content: center;
+  }
 
+  /* Marquee */
   .marquee-track { gap: 1.5rem; animation-duration: 14s; }
 
+  /* Section headers */
   .section { padding: var(--section-gap) var(--margin); }
   .section-header { margin-bottom: 2.5rem; }
+  .section-header .headline-lg { font-size: clamp(22px, 7vw, 30px); }
 
+  /* Skills */
   .skills-grid { grid-template-columns: 1fr; }
-  .skill-item { border-right: none; padding: 2rem 0; }
-  .skill-item:nth-child(even) { padding-left: 0; }
+  .skill-item {
+    border-right: none;
+    padding: 2rem 0;
+  }
+  .skill-item:nth-child(even) { padding-left: 0; border-right: none; }
   .skill-title { font-size: clamp(22px, 8vw, 30px); }
 
+  /* Projects */
   .project-card-inner { grid-template-columns: 1fr; }
   .project-img-wrap { aspect-ratio: 4/3; }
-  .project-meta { padding: 1.5rem 0; gap: 0.8rem; }
+  .project-meta { padding: 1.5rem var(--margin); gap: 0.8rem; }
   .project-title { font-size: 20px; }
+  .code-preview { font-size: 9px; padding: 1rem; line-height: 1.7; }
 
+  /* Timeline */
   .timeline-item { grid-template-columns: 1fr; gap: 0.5rem; padding: 2rem 0; }
   .timeline-year { padding-top: 0; }
+  .timeline-role { font-size: clamp(18px, 5vw, 24px); }
+  .timeline-bullets { padding-left: 0.5rem; }
 
+  /* Certs */
   .certs-grid { grid-template-columns: 1fr; }
-  .cert-card { padding: 1.5rem; gap: 1rem; }
+  .cert-card { padding: 1.5rem; gap: 1rem; flex-direction: row; align-items: flex-start; }
   .cert-name { font-size: 14px; }
 
+  /* Testimonials */
   .testimonial { padding: 2.5rem 0; }
-  .testimonial-quote { font-size: clamp(18px, 5vw, 24px); }
+  .testimonial-quote { font-size: clamp(17px, 5vw, 22px); }
 
-  .about-hero { min-height: 50vh; padding: calc(var(--nav-h) + 3rem) var(--margin) 2.5rem; }
+  /* About */
+  .about-hero {
+    min-height: 50vh;
+    padding: calc(var(--nav-h) + 3rem) var(--margin) 2.5rem;
+  }
   .about-intro-grid { grid-template-columns: 1fr; gap: 2.5rem; padding: 3rem var(--margin); }
-  .about-name-big { font-size: clamp(42px, 13vw, 64px); }
+  .about-name-big { font-size: clamp(40px, 13vw, 58px); }
   .about-meta-list { gap: 1.5rem; }
+  .skills-tag-cloud { gap: 0.4rem; }
+  .skill-tag { font-size: 9px; padding: 0.3rem 0.6rem; }
 
-  .contact-hero { min-height: 50vh; padding: calc(var(--nav-h) + 3rem) var(--margin) 2rem; }
-  .contact-big-title { font-size: clamp(34px, 11vw, 52px); margin-bottom: 1.2rem; }
+  /* Contact */
+  .contact-hero {
+    min-height: 50vh;
+    padding: calc(var(--nav-h) + 3rem) var(--margin) 2rem;
+  }
+  .contact-big-title { font-size: clamp(30px, 11vw, 48px); margin-bottom: 1.2rem; line-height: 1.05; }
   .contact-links-grid { grid-template-columns: 1fr; margin: 0 var(--margin); }
   .contact-link-card { padding: 1.5rem; }
+  .contact-link-name { font-size: 16px; }
   .contact-form-section { padding: 3rem var(--margin); }
   .contact-form { grid-template-columns: 1fr; max-width: 100%; }
   .form-field.full { grid-column: 1; }
   .form-field { padding: 1.2rem 1.5rem; }
+  .form-submit { padding: 1.2rem 1.5rem; }
 
+  /* Footer */
   .footer { padding: 3rem var(--margin) 2rem; }
   .footer-inner { gap: 2.5rem; }
   .footer-top { grid-template-columns: 1fr; gap: 2rem; }
@@ -611,13 +656,16 @@ ul { list-style: none; }
   .footer-bottom { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
   .footer-location { display: none; }
 
+  /* Project detail */
   .project-hero { padding: calc(var(--nav-h) + 3rem) var(--margin) 2rem; }
-  .project-hero-title { font-size: clamp(28px, 9vw, 44px); margin-bottom: 2rem; }
+  .project-hero-title { font-size: clamp(24px, 9vw, 40px); margin-bottom: 2rem; }
   .project-hero-meta { gap: 1.5rem; flex-direction: column; }
-  .project-content { padding: 3rem var(--margin); }
+  .project-content { padding: 3rem var(--margin); max-width: 100%; }
 }
 
-/* ---- SM: Phones (480–639px) ---- */
+/* ==========================================================================
+   SM — Standard phones (480–639px) — iPhone 14/15, Galaxy S
+   ========================================================================== */
 @media (min-width: 480px) and (max-width: 639px) {
   :root {
     --margin: 22px;
@@ -627,39 +675,55 @@ ul { list-style: none; }
 
   .nav-links { display: none; }
   .nav-menu-toggle { display: flex; }
+  .nav-mobile-menu { padding: 1.5rem var(--margin); }
   .nav-mobile-menu.open { display: flex; }
 
-  .hero { padding: calc(var(--nav-h) + 4rem) var(--margin) 3.5rem; min-height: 100svh; }
-  .hero-title { font-size: clamp(44px, 11vw, 68px); }
+  .hero {
+    padding: calc(var(--nav-h) + 4rem) var(--margin) 3.5rem;
+    min-height: 100svh;
+  }
+  .hero-title { font-size: clamp(44px, 11vw, 64px); }
   .hero-sub { flex-direction: column; gap: 1.5rem; }
+  .hero-sub .body-lg { min-width: unset; width: 100%; }
   .hero-scroll-hint { display: none; }
+
+  .section-header .headline-lg { font-size: clamp(24px, 6vw, 34px); }
 
   .skills-grid { grid-template-columns: 1fr; }
   .skill-item { border-right: none; padding: 2.2rem 0; }
-  .skill-item:nth-child(even) { padding-left: 0; }
+  .skill-item:nth-child(even) { padding-left: 0; border-right: none; }
 
   .project-card-inner { grid-template-columns: 1fr; }
   .project-img-wrap { aspect-ratio: 16/9; }
-  .project-meta { padding: 1.8rem 0; }
+  .project-meta { padding: 1.8rem var(--margin); }
 
   .timeline-item { grid-template-columns: 70px 1fr; gap: 1rem; padding: 2rem 0; }
 
   .certs-grid { grid-template-columns: 1fr; }
 
+  .about-hero { min-height: 50vh; padding: calc(var(--nav-h) + 3.5rem) var(--margin) 2.5rem; }
   .about-intro-grid { grid-template-columns: 1fr; gap: 2.5rem; padding: 4rem var(--margin); }
-  .about-name-big { font-size: clamp(48px, 12vw, 72px); }
+  .about-name-big { font-size: clamp(48px, 12vw, 70px); }
 
-  .contact-big-title { font-size: clamp(38px, 10vw, 60px); }
-  .contact-links-grid { grid-template-columns: 1fr; }
+  .contact-big-title { font-size: clamp(36px, 10vw, 56px); }
+  .contact-links-grid { grid-template-columns: 1fr; margin: 0 var(--margin); }
   .contact-form { grid-template-columns: 1fr; }
   .form-field.full { grid-column: 1; }
 
   .footer-top { grid-template-columns: 1fr; }
   .footer-links-grid { grid-template-columns: 1fr 1fr; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .footer-location { display: none; }
+
+  .project-hero { padding: calc(var(--nav-h) + 3.5rem) var(--margin) 2rem; }
+  .project-hero-title { font-size: clamp(28px, 8vw, 44px); }
+  .project-hero-meta { gap: 1.5rem; flex-wrap: wrap; }
+  .project-content { padding: 3.5rem var(--margin); max-width: 100%; }
 }
 
-/* ---- MD: Large phones / small tablets (640–767px) ---- */
+/* ==========================================================================
+   MD — Large phones / small tablets (640–767px) — iPhone Pro Max, Galaxy Ultra
+   ========================================================================== */
 @media (min-width: 640px) and (max-width: 767px) {
   :root {
     --margin: 28px;
@@ -668,9 +732,10 @@ ul { list-style: none; }
 
   .nav-links { display: none; }
   .nav-menu-toggle { display: flex; }
+  .nav-mobile-menu { padding: 1.5rem var(--margin); }
   .nav-mobile-menu.open { display: flex; }
 
-  .hero-title { font-size: clamp(48px, 10vw, 76px); }
+  .hero-title { font-size: clamp(48px, 10vw, 74px); }
   .hero-sub { flex-direction: column; gap: 1.5rem; }
   .hero-scroll-hint { display: none; }
 
@@ -679,25 +744,33 @@ ul { list-style: none; }
   .skill-item:nth-child(even) { padding-left: 1.5rem; padding-right: 0; }
 
   .project-card-inner { grid-template-columns: 1fr; }
-  .project-meta { padding: 2rem 0; }
+  .project-meta { padding: 2rem var(--margin); }
 
   .timeline-item { grid-template-columns: 90px 1fr; gap: 1.5rem; }
 
   .certs-grid { grid-template-columns: 1fr 1fr; }
 
-  .about-intro-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .about-hero { min-height: 50vh; padding: calc(var(--nav-h) + 4rem) var(--margin) 3rem; }
+  .about-intro-grid { grid-template-columns: 1fr; gap: 3rem; padding: 5rem var(--margin); }
   .about-name-big { font-size: clamp(52px, 11vw, 80px); }
 
-  .contact-links-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-big-title { font-size: clamp(40px, 9vw, 60px); }
+  .contact-links-grid { grid-template-columns: repeat(2, 1fr); margin: 0 var(--margin); }
   .contact-form { grid-template-columns: 1fr; }
   .form-field.full { grid-column: 1; }
 
   .footer-top { grid-template-columns: 1fr; }
   .footer-links-grid { grid-template-columns: repeat(3, 1fr); }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .footer-location { display: none; }
+
+  .project-hero-title { font-size: clamp(32px, 7vw, 50px); }
+  .project-content { padding: 4rem var(--margin); max-width: 100%; }
 }
 
-/* ---- LG: Tablets / iPad portrait (768–1023px) ---- */
+/* ==========================================================================
+   LG — Tablets / iPad portrait (768–1023px) — iPad mini, Air, standard
+   ========================================================================== */
 @media (min-width: 768px) and (max-width: 1023px) {
   :root {
     --margin: 36px;
@@ -706,12 +779,12 @@ ul { list-style: none; }
 
   .nav-links { display: none; }
   .nav-menu-toggle { display: flex; }
-  .nav-mobile-menu.open { display: flex; }
   .nav-mobile-menu { padding: 2rem var(--margin); }
+  .nav-mobile-menu.open { display: flex; }
 
   .hero { padding: calc(var(--nav-h) + 5rem) var(--margin) 4rem; }
   .hero-title { font-size: clamp(54px, 9vw, 86px); }
-  .hero-sub { gap: 2rem; }
+  .hero-sub { gap: 2rem; flex-wrap: wrap; }
   .hero-scroll-hint { display: none; }
 
   .skills-grid { grid-template-columns: 1fr 1fr; }
@@ -720,24 +793,32 @@ ul { list-style: none; }
 
   .project-card-inner { grid-template-columns: 1fr; }
   .project-img-wrap { aspect-ratio: 16/8; }
-  .project-meta { padding: 2rem 0; }
+  .project-meta { padding: 2.5rem var(--margin); }
 
   .timeline-item { grid-template-columns: 100px 1fr; gap: 2rem; }
 
   .certs-grid { grid-template-columns: 1fr 1fr; }
 
-  .about-intro-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .about-hero { min-height: 55vh; padding: calc(var(--nav-h) + 4rem) var(--margin) 3rem; }
+  .about-intro-grid { grid-template-columns: 1fr 1fr; gap: 3rem; padding: 6rem var(--margin); }
   .about-name-big { font-size: clamp(52px, 8vw, 88px); }
 
-  .contact-links-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-hero { min-height: 55vh; }
+  .contact-big-title { font-size: clamp(44px, 8vw, 72px); }
+  .contact-links-grid { grid-template-columns: repeat(2, 1fr); margin: 0 var(--margin); }
   .contact-form { grid-template-columns: 1fr 1fr; max-width: 100%; }
 
   .footer-top { grid-template-columns: 1fr 2fr; gap: 3rem; }
   .footer-links-grid { grid-template-columns: repeat(3, 1fr); }
   .footer-bottom { flex-wrap: wrap; }
+
+  .project-hero-title { font-size: clamp(36px, 6vw, 60px); }
+  .project-content { padding: 5rem var(--margin); }
 }
 
-/* ---- XL: iPad Pro / large tablets landscape (1024–1279px) ---- */
+/* ==========================================================================
+   XL — iPad Pro / Large tablets landscape (1024–1279px)
+   ========================================================================== */
 @media (min-width: 1024px) and (max-width: 1279px) {
   :root {
     --margin: 4vw;
@@ -754,44 +835,65 @@ ul { list-style: none; }
 
   .about-intro-grid { grid-template-columns: 1fr 1fr; gap: 4rem; }
 
-  .certs-grid { grid-template-columns: 1fr 1fr; }
+  .certs-grid { grid-template-columns: repeat(2, 1fr); }
 
   .footer-top { grid-template-columns: 1fr 2fr; }
   .footer-links-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
-/* ---- 2XL: Laptops (1280–1535px) ---- */
+/* ==========================================================================
+   2XL — MacBook 13/14" / Standard Laptops (1280–1535px)
+   ========================================================================== */
 @media (min-width: 1280px) and (max-width: 1535px) {
   :root {
     --margin: 5vw;
     --section-gap: 10rem;
   }
 
+  .nav-links { display: flex; }
+  .nav-menu-toggle { display: none; }
+
   .hero-title { font-size: clamp(80px, 8.5vw, 112px); }
   .project-card-inner { grid-template-columns: 1fr 1fr; }
   .about-intro-grid { grid-template-columns: 1fr 1fr; gap: 5rem; }
   .certs-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-top { grid-template-columns: 1fr 2fr; }
+  .footer-links-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
-/* ---- 3XL: Desktops / iMac (1536–1919px) ---- */
+/* ==========================================================================
+   3XL — MacBook Pro 16" / iMac / Desktop (1536–1919px)
+   ========================================================================== */
 @media (min-width: 1536px) and (max-width: 1919px) {
   :root {
     --margin: 6vw;
     --section-gap: 11rem;
   }
 
+  .nav-links { display: flex; }
+  .nav-menu-toggle { display: none; }
+
   .hero-title { font-size: clamp(100px, 9vw, 128px); }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .certs-grid { grid-template-columns: repeat(4, 1fr); }
+  .project-card-inner { grid-template-columns: 1fr 1fr; }
   .project-meta { padding: 3.5rem 4.5rem; }
+  .footer-top { grid-template-columns: 1fr 2fr; }
+  .footer-links-grid { grid-template-columns: repeat(3, 1fr); }
+  .testimonial-quote { font-size: clamp(28px, 2.5vw, 42px); }
 }
 
-/* ---- 4XL: Wide screens / large Mac / 4K (1920px+) ---- */
+/* ==========================================================================
+   4XL — 4K / Ultrawide / Large Mac displays (1920px+)
+   ========================================================================== */
 @media (min-width: 1920px) {
   :root {
     --margin: 8vw;
     --section-gap: 14rem;
   }
+
+  .nav-links { display: flex; }
+  .nav-menu-toggle { display: none; }
 
   .hero-title { font-size: clamp(110px, 8vw, 160px); }
   .hero-sub { max-width: 900px; }
@@ -812,6 +914,7 @@ ul { list-style: none; }
   .contact-big-title { font-size: clamp(80px, 7.5vw, 140px); }
 
   .footer-logo { font-size: 40px; }
+  .footer-top { grid-template-columns: 1fr 2fr; }
+  .footer-links-grid { grid-template-columns: repeat(3, 1fr); }
   .testimonial-quote { font-size: clamp(32px, 2.5vw, 48px); }
 }
-
